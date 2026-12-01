@@ -1,0 +1,15 @@
+cohort	source_field	health_label	periodontitis_label	classification	note
+SRP075100	sample title prefix	HP	D1P (before therapy); D2P (after)	not stated in public metadata	Same tooth before and after non-surgical therapy (Chen et al. 2018)
+PRJNA863881	BioSample periodontal_health_status	health	stage I–IV	2017 AAP/EFP (stages)	Gingivitis subjects excluded from the health/periodontitis contrast
+PRJEB83770	BioSample nose/mouth/teeth/throat disorder	Healthy	Periodontitis	not stated in public metadata	Gingivitis subjects excluded; cohort of Santi-Rocca et al. 2025
+PRJNA1470369	BioSample host_disease	healthy	Stage I–IV periodontitis	2017 AAP/EFP (stages)
+PRJNA773202 / PRJNA773195	BioSample Health_condition	Healthy	Periodontitis	not stated in public metadata	Systemically healthy subjects; mock communities dropped
+PRJNA726254	BioSample host_disease	healthy periodontium	chronic periodontitis (before); chronic periodontitis-treated (after)	1999 AAP (chronic periodontitis)
+PRJNA1294584	BioSample title	— (control = gingivitis)	Stage2–Stage4	2017 AAP/EFP (stages)	Control group is gingivitis per Sawangpanyangkura et al. 2026; no health group
+PRJNA786436	BioSample treatment group	—	non-responding (NR) and good-response (GR) sites	responder status assigned by the original authors from 3-month clinical outcome	Byrne et al. 2022
+PRJNA736618	experiment title	—	patient at day 0, 1, 7, 90	not stated in public metadata	Johnston et al. 2021
+PRJEB106816	BioSample description	—	Intervention and Control arms	not stated in public metadata	Randomised trial in nursing-home residents (Barbe et al. 2026)
+SRP051201	library name	H	CP	1999 AAP (chronic periodontitis)	Kirst et al. 2015; two sites per subject averaged
+SRP009299	library name suffix	H (subjects without periodontitis)	D	not stated in public metadata	Healthy sites of periodontitis subjects excluded, as in Chen et al. 2022
+SRP226726	library name prefix	N	P	not stated in public metadata	Pei et al. 2020
+SRP062274	BioSample responder	—	responder / non-responder	responder status assigned by the original authors	Bizzarro et al. 2016; chronic periodontitis

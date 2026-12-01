@@ -1,0 +1,37 @@
+classifier	analysis	measure	n_patients	median	n_decreased	p_exact
+nb	therapy, 3m - baseline	SMDI	5	-1.65832	5	0.0625
+nb	therapy, 3m - baseline	SMDI_simplified	5	-2.64414	5	0.0625
+nb	therapy, 3m - baseline	PC2014_moderate	5	-0.0342683	5	0.0625
+nb	therapy, 3m - baseline	complex_Red	5	-0.0558208	5	0.0625
+nb	therapy, 3m - baseline	complex_Orange	5	-0.0155678	4	0.4375
+nb	therapy, 3m - baseline	complex_Yellow	5	-0.00021805	3	0.8125
+nb	therapy, 3m - baseline	complex_Green	5	0.00491593	1	0.125
+nb	therapy, 3m - baseline	complex_Purple	5	-0.000137641	3	0.8125
+nb	therapy, 3m - baseline	complex_Blue	5	0.0387723	2	0.3125
+nb	baseline, NR - GR sites within patient	SMDI	5	0.335993	2	0.625
+nb	baseline, NR - GR sites within patient	SMDI_simplified	5	-0.181667	3	1
+nb	baseline, NR - GR sites within patient	PC2014_moderate	5	0.000466027	2	1
+nb	baseline, NR - GR sites within patient	complex_Red	5	0.0381201	1	0.4375
+nb	baseline, NR - GR sites within patient	complex_Orange	5	-0.0240919	4	0.625
+nb	baseline, NR - GR sites within patient	complex_Yellow	5	9.51091e-05	1	0.273322
+nb	baseline, NR - GR sites within patient	complex_Green	5	0.00111789	0	0.0625
+nb	baseline, NR - GR sites within patient	complex_Purple	5	-0.000432352	4	0.1875
+nb	baseline, NR - GR sites within patient	complex_Blue	5	-0.00249259	3	1
+vsearch	therapy, 3m - baseline	SMDI	5	-1.67116	5	0.0625
+vsearch	therapy, 3m - baseline	SMDI_simplified	5	-2.59605	5	0.0625
+vsearch	therapy, 3m - baseline	PC2014_moderate	5	-0.0366301	4	0.125
+vsearch	therapy, 3m - baseline	complex_Red	5	-0.0558208	4	0.1875
+vsearch	therapy, 3m - baseline	complex_Orange	5	-0.0155678	4	0.4375
+vsearch	therapy, 3m - baseline	complex_Yellow	5	0.0113034	1	0.4375
+vsearch	therapy, 3m - baseline	complex_Green	5	0.00491593	1	0.125
+vsearch	therapy, 3m - baseline	complex_Purple	5	-0.000156082	3	0.8125
+vsearch	therapy, 3m - baseline	complex_Blue	5	0.0387723	2	0.3125
+vsearch	baseline, NR - GR sites within patient	SMDI	5	0.444245	2	0.4375
+vsearch	baseline, NR - GR sites within patient	SMDI_simplified	5	-0.196133	4	0.625
+vsearch	baseline, NR - GR sites within patient	PC2014_moderate	5	-0.0172545	3	0.625
+vsearch	baseline, NR - GR sites within patient	complex_Red	5	0.0074743	2	1
+vsearch	baseline, NR - GR sites within patient	complex_Orange	5	-0.0240861	4	0.625
+vsearch	baseline, NR - GR sites within patient	complex_Yellow	5	-0.00120251	3	1
+vsearch	baseline, NR - GR sites within patient	complex_Green	5	0.00103545	0	0.0625
+vsearch	baseline, NR - GR sites within patient	complex_Purple	5	-0.000354893	4	0.3125
+vsearch	baseline, NR - GR sites within patient	complex_Blue	5	-0.00249259	3	0.8125

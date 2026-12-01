@@ -23,7 +23,7 @@ source:
 {% else %}
   url: https://github.com/LaBiOmicS/q2-periobiome/archive/refs/tags/{{ version }}.tar.gz
   # curl -sL <url> | sha256sum
-  sha256: 8a7412033cfc5947f0f4512c64b41657a840fb56d9e61eb6eef19d325c8a8bc6
+  sha256: 856f5bf46cd52ec30f1cb2b782a839aad69baab8ab0d07f605dd500319e96190
 {% endif %}
 
 build:
